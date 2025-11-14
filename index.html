@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PodcastApp – DJS02</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <img
+            src="HeaderImages/podcast-logo.png"
+            alt="Podcast logo"
+            class="brand-logo"
+          />
+          <span class="brand-name">PodcastApp</span>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" aria-label="Search">🔍</button>
+          <img src="HeaderImages/face.png" alt="Profile" class="avatar" />
+        </div>
+      </div>
+    </header>
+
+    <!-- Page -->
+    <div class="page">
+      <!-- Filters -->
+      <section class="filters">
+        <div class="filters-inner">
+          <span class="filter-label">Filter by:</span>
+          <div class="filter-row">
+            <label class="select-shell">
+              <select
+                id="genreSelect"
+                class="select-input"
+                aria-label="Filter by genre"
+              ></select>
+            </label>
+            <label class="select-shell">
+              <select
+                id="sortSelect"
+                class="select-input"
+                aria-label="Sort order"
+              >
+                <option value="recent" selected>Recently Updated</option>
+                <option value="popular">Most Popular</option>
+                <option value="newest">Newest</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grid -->
+      <main id="podcastGrid" class="podcast-grid" aria-live="polite"></main>
+    </div>
+
+    <!-- Modal roots -->
+    <div
+      id="modalBackdrop"
+      class="modal-backdrop hidden"
+      aria-hidden="true"
+    ></div>
+    <div
+      id="podcastModal"
+      class="modal hidden"
+      role="dialog"
+      aria-modal="true"
+    ></div>
+
+    <!-- Components / App -->
+    <script type="module" src="./src/components/PodcastCard.js"></script>
+    <script type="module" src="./src/components/createModal.js"></script>
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
