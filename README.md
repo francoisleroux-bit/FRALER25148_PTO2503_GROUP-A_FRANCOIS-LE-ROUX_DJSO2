@@ -9,9 +9,9 @@ The app demonstrates modular front-end architecture, reusable components, and ac
 
 This project allows users to:
 
-  -Browse a grid of podcast shows.
-  -Filter and sort by genre or recency.
-  -View detailed podcast information in a modal without leaving the page.
+  - Browse a grid of podcast shows.
+  - Filter and sort by genre or recency.
+  - View detailed podcast information in a modal without leaving the page.
 
 It focuses on clean JavaScript structure, semantic HTML, and responsive CSS, showcasing best practices in component-based front-end design.
 
@@ -19,60 +19,60 @@ It focuses on clean JavaScript structure, semantic HTML, and responsive CSS, sho
 
 ## 🎨 Design & UX
 
--Modern, minimal interface inspired by popular podcast platforms.
+- Modern, minimal interface inspired by popular podcast platforms.
 
--Fully responsive grid layout adapting across desktop, tablet, and mobile.
+- Fully responsive grid layout adapting across desktop, tablet, and mobile.
 
--Accessible controls with keyboard support for navigation and modals.
+- Accessible controls with keyboard support for navigation and modals.
 
--Clear typography, consistent spacing, and smooth modal transitions.
+- Clear typography, consistent spacing, and smooth modal transitions.
 
 ---
 
 ## 📦 Core Features
 ### 🎧 Podcast Previews
 
--Each card displays:
-    -Podcast cover image
-    -Title
-    -Number of seasons
-    -Genre tags
+- Each card displays:
+    - Podcast cover image
+    - Title
+    - Number of seasons
+    - Genre tags
 
--Last updated date (in a human-readable format)
+- Last updated date (in a human-readable format)
 
 ---
 
 ## 💬 Modal Details
 
--Clicking a card opens a modal with:
+- Clicking a card opens a modal with:
 
-  -Full description
-  -Larger cover image
-  -Genre list and update info
-  -List of seasons and episode counts
+  - Full description
+  - Larger cover image
+  - Genre list and update info
+  - List of seasons and episode counts
 
--Modal can be closed via button, ESC key, or backdrop click.
+- Modal can be closed via button, ESC key, or backdrop click.
 
 ---
 
 ## 🧠 Intelligent Date Formatting
 
--Dynamic relative updates such as:
-    -“Updated today”
-    -“Updated 2 months ago”
-    -“Updated 1 and a half years ago”
+- Dynamic relative updates such as:
+    - “Updated today”
+    - “Updated 2 months ago”
+    - “Updated 1 and a half years ago”
 
 ---
 
 ## 🧩 Code Architecture
 
--Web Components for reusable podcast cards.
+- Web Components for reusable podcast cards.
 
--Utility modules for date handling and genre mapping.
+- Utility modules for date handling and genre mapping.
 
--Pure functions for predictable rendering and clean logic separation.
+- Pure functions for predictable rendering and clean logic separation.
 
--Data-driven design using static JSON-style arrays (data.js).
+- Data-driven design using static JSON-style arrays (data.js).
 
 ---
 
@@ -84,45 +84,45 @@ It focuses on clean JavaScript structure, semantic HTML, and responsive CSS, sho
  - 📜 styles.css
  - 📜 data.js
  - 📂 HeaderImages
-    -podcast-logo.png
-     -face.png
+    - podcast-logo.png
+     - face.png
   -📂 src
-    -📂 components
+    - 📂 components
     - PodcastCard.js
     - createModal.js
     - 📂 utils
-       -DateUtils.js
-       -GenreService.js
+       - DateUtils.js
+       - GenreService.js
 
 ---
 
 ## ⚙️ Technical Highlights
 
--No frameworks — pure vanilla JavaScript modules.
+- No frameworks — pure vanilla JavaScript modules.
 
--Web Component <podcast-card> for each preview card.
+- Web Component <podcast-card> for each preview card.
 
--Dynamic modal rendering for podcast details.
+- Dynamic modal rendering for podcast details.
 
--Human-readable date utilities for clarity.
+- Human-readable date utilities for clarity.
 
--CSS Grid for responsive layouts with consistent box sizing.
+- CSS Grid for responsive layouts with consistent box sizing.
 
--Header images integrated via:
-  -HeaderImages/podcast-logo.png
-  -HeaderImages/face.png
+- Header images integrated via:
+  - HeaderImages/podcast-logo.png
+  - HeaderImages/face.png
 
 ---
 
 ## 💡 User Experience
 
--Fully accessible (ARIA roles, keyboard interactions).
+- Fully accessible (ARIA roles, keyboard interactions).
 
--Scroll-lock and focus management while modal is active.
+- Scroll-lock and focus management while modal is active.
 
--Consistent image scaling with object-fit: cover to remove grey padding.
+- Consistent image scaling with object-fit: cover to remove grey padding.
 
--Equal card sizing ensures visual consistency across the grid.
+- Equal card sizing ensures visual consistency across the grid.
 
 ---
 
@@ -142,10 +142,10 @@ It focuses on clean JavaScript structure, semantic HTML, and responsive CSS, sho
 
 ## 🧾 Deliverables
 
--A fully functional, responsive podcast preview web app.
+- A fully functional, responsive podcast preview web app.
 
--Consistent, modern layout that adapts fluidly across devices.
+- Consistent, modern layout that adapts fluidly across devices.
 
--Organized, modular file structure demonstrating scalable front-end development.
+- Organized, modular file structure demonstrating scalable front-end development.
 
 ---
